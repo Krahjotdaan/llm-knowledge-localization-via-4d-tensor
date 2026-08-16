@@ -1,0 +1,5 @@
+.env
+.venv
+.dataset_cache
+.hf_cache
+__pycache__
