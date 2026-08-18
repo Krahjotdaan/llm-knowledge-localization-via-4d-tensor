@@ -1,4 +1,4 @@
-https://download.pytorch.org/whl/cu130/torch-2.12.0%2Bcu130-cp312-cp312-win_amd64.whl 
+https://download.pytorch.org/whl/cu132/torch-2.12.0%2Bcu132-cp312-cp312-win_amd64.whl 
 tensornetwork 
 transformers 
 datasets 
